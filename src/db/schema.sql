@@ -25,6 +25,6 @@ CREATE INDEX IF NOT EXISTS idx_webhook_events_poll
     attempt_number INT NOT NULL,
     response_status INT,
     response_body TEXT,
-    durations_ms INT NOT NULL,
+    duration_ms INT NOT NULL,
     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
  );
