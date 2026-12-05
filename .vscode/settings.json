@@ -1,0 +1,6 @@
+﻿{
+  "mssql.enableSqlAuthenticationProvider": false,
+  "files.associations": {
+    "*.sql": "postgres"
+  }
+}
